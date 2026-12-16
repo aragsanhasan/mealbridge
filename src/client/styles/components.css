@@ -1,0 +1,16 @@
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem; }
+.card h3 { margin: 0 0 .5rem; }
+.muted { color: var(--muted); }
+.badge { display: inline-block; padding: .15rem .6rem; border-radius: 99px; background: var(--accent); color: #fff; font-size: .8rem; }
+.bar { height: 6px; background: var(--line); border-radius: 6px; margin: .6rem 0; }
+.bar span { display: block; height: 100%; border-radius: 6px; background: var(--accent); }
+.stat b { display: block; font-size: 1.8rem; }
+input, select, button { font: inherit; padding: .55rem .7rem; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--text); }
+button, .button { cursor: pointer; background: var(--accent); border-color: var(--accent); color: #fff; }
+.button { display: inline-block; padding: .55rem .9rem; border-radius: 8px; text-decoration: none; }
+button.danger { background: var(--danger); border-color: var(--danger); }
+form label { display: block; margin-bottom: .9rem; }
+form input, form select { display: block; width: 100%; margin-top: .3rem; }
+.error { color: var(--danger); font-size: .85rem; }
+#toast { position: fixed; bottom: 1rem; right: 1rem; }
+#toast p { background: var(--text); color: var(--bg); padding: .7rem 1rem; border-radius: 8px; }

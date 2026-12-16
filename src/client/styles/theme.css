@@ -1,0 +1,13 @@
+:root {
+  --accent: #2e7d32;
+  --bg: #f7f7f5;
+  --card: #ffffff;
+  --text: #1d1f23;
+  --muted: #676c75;
+  --line: #e4e4e0;
+  --danger: #c0392b;
+  --radius: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #14161a; --card: #1d2026; --text: #eceef1; --muted: #9aa0aa; --line: #2e323a; }
+}
